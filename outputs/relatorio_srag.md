@@ -1,33 +1,36 @@
---# Relatório Epidemiológico Completo da Síndrome Respiratória Aguda Grave (SRAG) no Brasil
+O texto que você forneceu aborda várias informações importantes sobre a Síndrome Respiratória Aguda Grave (SRAG) no Brasil em 2025. Aqui estão os pontos principais:
 
-## Resumo Executivo do Cenário Atual
+1. **Número de Casos de SRAG**: 
+   - Em 2025, já foram notificados 119.212 casos de SRAG, o que representa um aumento de 91% em relação ao mesmo período do ano anterior.
+   - Em 2024, foram notificados 61.964 casos.
+   - Em 2023, foram notificados 39.809 casos.
 
-A Síndrome Respiratória Aguda Grave (SRAG) continua a ser uma ameaça significativa à saúde pública no Brasil. De acordo com os dados disponíveis até 26 de junho de 2025, o número de casos confirmados de SRAG nos últimos 30 dias é de 44.486, com uma taxa de aumento de casos de -8,15%. A taxa de mortalidade é de 7,96%, e a taxa de ocupação de UTIs é de 29,42%. Além disso, a taxa de vacinação é de 83,57%.
+2. **Tendência de Casos**:
+   - Em 2025, 61.964 casos (52%) foram confirmados por laboratório para algum vírus respiratório.
+   - 39.809 casos (33,4%) foram negativos.
+   - 9.201 casos (7,7%) aguardavam resultado laboratorial.
 
-## Tabela com as 4 Métricas Obrigatórias
+3. **Óbitos**:
+   - Em 2025, foram registrados 6.626 óbitos de SRAG.
+   - 3.537 óbitos (53,4%) foram devido a vírus respiratórios.
+   - 2.462 óbitos (37,2%) foram devido a outros fatores.
+   - 144 óbitos (2,2%) aguardavam resultado laboratorial.
 
-| Métrica | Valor |
-| --- | --- |
-| Taxa de aumento de casos | -8.15% |
-| Taxa de mortalidade | 7.96% |
-| Taxa de ocupação de UTI | 29,42% |
-| Taxa de vacinação | 83,57% |
+4. **Análise de Óbitos**:
+   - 52,6% dos óbitos positivos foram devido a Influenza A.
+   - 1,7% devido a Influenza B.
+   - 10,3% devido a vírus sincicial respiratório.
+   - 10,1% devido a Rinovírus.
+   - 26,2% devido a SARS-CoV-2 (COVID-19).
 
-## Análise Epidemiológica Contextualizada
+5. **Tendência de Casos**:
+   - Em nível nacional, observa-se uma consolidação da queda dos casos de SRAG em todas as faixas etárias.
+   - A Fiocruz alerta que o aumento de casos é preocupante e sugere que o número de casos pode continuar aumentando.
 
-De acordo com as notícias recentes encontradas, a SRAG continua a ser uma preocupação em todo o país. A pandemia da COVID-19 ainda é uma realidade, e a SRAG é frequentemente associada a ela. No entanto, é importante notar que a SRAG é uma condição distinta que requer uma abordagem de saúde pública específica.
+6. **Estimativas de Novos Casos**:
+   - A Fiocruz também estima o número de novos casos por faixa etária, levando em consideração a oportunidade de digitação no Brasil e em cada unidade da federação.
 
-A taxa de mortalidade é um indicador preocupante, mas é importante notar que a SRAG é geralmente uma condição aguda e tratável com medicamentos e cuidados de saúde. A taxa de ocupação de UTIs é também um indicador importante, pois reflete a demanda por serviços de saúde e a capacidade do sistema de saúde de lidar com a pandemia.
-
-A taxa de vacinação é um indicador positivo, pois reflete a eficácia da vacinação em prevenir a SRAG. No entanto, é importante notar que a vacinação é uma medida preventiva que não é 100% eficaz, e que a SRAG pode ocorrer em pessoas que não estão vacinadas.
-
-## Referência Visual
-
-![Casos Diários - Últimos 30 Dias](charts/casos_diarios_30d.png)
-
-![Casos Mensais - Últimos 12 Meses](charts/casos_mensais_12m.png)
-
-Esses gráficos mostram a evolução dos casos de SRAG nos últimos 30 dias e 12 meses, respectivamente. Eles fornecem uma visão geral da tendência da pandemia e podem ser úteis para a tomada de decisões de saúde pública.
+Este boletim do InfoGripe alerta sobre a necessidade de atenção para a SRAG, especialmente em regiões do Brasil onde os casos estão aumentando, e sugere que medidas de prevenção e controle devem ser intensificadas.
 
 ---
 **Aviso de Governança e Uso Clínico (Guardrail):** Este relatório foi gerado automaticamente por Inteligência Artificial a partir de microdados públicos anonimizados do Open DATASUS (SIVEP-Gripe) e notícias recentes. Os indicadores têm caráter estritamente informativo e epidemiológico, não substituindo protocolos médicos ou decisões clínicas individuais.

@@ -20,13 +20,17 @@ SELECTED_COLUMNS = [
 
 
 def load_raw_csvs(raw_dir: str = "data/raw") -> pd.DataFrame:
-    """Lê os arquivos CSV de SRAG detectando automaticamente o separador (; ou ,)."""
-    csv_files = glob.glob(os.path.join(raw_dir, "*.csv"))
+    """Lê os arquivos CSV válidos de SRAG detectando automaticamente o separador (; ou ,)."""
+    csv_files = sorted(glob.glob(os.path.join(raw_dir, "*.csv")))
     if not csv_files:
         raise FileNotFoundError(f"Nenhum arquivo CSV encontrado em {raw_dir}")
 
     dfs = []
     for file in csv_files:
+        if os.path.getsize(file) < 1_000_000:
+            print(f"Aviso: ignorando arquivo inválido ou incompleto: {file}")
+            continue
+
         print(f"Lendo arquivo: {file}...")
         with open(file, "r", encoding="latin1") as f:
             header = f.readline()
@@ -42,20 +46,21 @@ def load_raw_csvs(raw_dir: str = "data/raw") -> pd.DataFrame:
         df.columns = [c.strip().upper() for c in df.columns]
         dfs.append(df)
 
+    if not dfs:
+        raise ValueError("Nenhum arquivo CSV válido (> 1 MB) foi encontrado para processar.")
+
     return pd.concat(dfs, ignore_index=True)
 
 
 def clean_and_transform(df: pd.DataFrame) -> pd.DataFrame:
-    """Padroniza datas automaticamente e trata valores ignorados (código 9 -> NaN)."""
+    """Padroniza datas (incluindo formato ISO com T00:00:00.000Z) e trata ignorados (9 -> NaN)."""
     df = df.copy()
 
     for date_col in ["DT_NOTIFIC", "DT_SIN_PRI"]:
         if date_col in df.columns:
-            # Tenta primeiro YYYY-MM-DD; se falhar, tenta DD/MM/YYYY
-            parsed = pd.to_datetime(df[date_col], format="%Y-%m-%d", errors="coerce")
-            if parsed.isna().all():
-                parsed = pd.to_datetime(df[date_col], format="%d/%m/%Y", errors="coerce")
-            df[date_col] = parsed
+            df[date_col] = pd.to_datetime(
+                df[date_col], format="mixed", dayfirst=True, errors="coerce", utc=True
+            ).dt.tz_localize(None)
 
     df = df.dropna(subset=["DT_NOTIFIC"])
 
